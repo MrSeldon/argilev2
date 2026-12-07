@@ -377,7 +377,7 @@
       "bazaar"
     ],
     "description": "Support group for the textile department of the Fine Arts Museums, with lectures, tours and workshops: the best single door into the city's textile scholars and collectors.",
-    "details": "Runs an Ethnic Textiles Study Group, a Bay Area Fiber Artists Archive, public lecture recordings and an annual Textile Bazaar (2026: Nov 7, 10am-4pm, St Mary's Cathedral Event Center, 1111 Gough St). Mapped at the de Young.",
+    "details": "Sinton Lecture: 'Warped Thinking: A Non-linear Approach to the Weavings of Miguel Arzabe', Saturday January 16, 2027, 10-11:30am, Koret Auditorium at the de Young and on Zoom (ticket price not on the home page). Runs an Ethnic Textiles Study Group, a Bay Area Fiber Artists Archive, public lecture recordings and an annual Textile Bazaar (2026: Nov 7, 10am-4pm, St Mary's Cathedral Event Center, 1111 Gough St). Mapped at the de Young.",
     "website": "https://www.textileartscouncil.org",
     "tags": [
       "sf-bay",
@@ -395,7 +395,7 @@
     ],
     "discipline": "lectures",
     "source": "https://www.textileartscouncil.org",
-    "lastVerified": "2026-10-28",
+    "lastVerified": "2026-12-07",
     "image": {
       "src": "/images/opportunities/baymk-textile-arts-council.webp",
       "alt": "A purple tie-dyed shawl with beaded tassels",
@@ -1080,7 +1080,7 @@
       "grants"
     ],
     "description": "The umbrella for Northern California's weaving and spinning guilds, running a conference with multi-day classes: the 2027 edition is in Redwood City.",
-    "details": "2026 conference at Asilomar offered tablet weaving, inkle, rigid heddle, shibori, painted warps and pine-needle basket classes. Publishes the regional guild list with meeting places, plus a conference grant. Mapped at the Walnut Creek address listed on its site.",
+    "details": "CNCH 2027 'My Favorite Things': April 1-4, 2027, Grand Bay Hotel, Redwood City. Per the registration booklet, early-bird registration opens Monday January 4, 2027 at 9am and closes February 28; conference grant applications are due December 14, 2026 (for members of CNCH guilds). 2026 conference at Asilomar offered tablet weaving, inkle, rigid heddle, shibori, painted warps and pine-needle basket classes. Publishes the regional guild list with meeting places, plus a conference grant. Mapped at the Walnut Creek address listed on its site.",
     "website": "https://www.cnch.org",
     "tags": [
       "sf-bay",
@@ -1099,7 +1099,7 @@
     ],
     "discipline": "lectures",
     "source": "https://www.cnch.org",
-    "lastVerified": "2026-10-28",
+    "lastVerified": "2026-12-07",
     "image": {
       "src": "/images/opportunities/baymk-cnch.webp",
       "alt": "Skeins of hand-dyed yarn hanging in a row",
@@ -1439,7 +1439,7 @@
       "workshops"
     ],
     "description": "San Jose museum devoted to quilts and textiles, with rotating exhibitions, a searchable collection, and events and workshops.",
-    "details": "Site lists exhibitions, events and workshops, a 50th-anniversary programme, SoFA pocket-park murals and 'Fiber Arts for Beginners' resources. Note its web address is now sj-mqt.org.",
+    "details": "Open call: 'The Next 50: A Bay Area Textile Open', a juried 50th-anniversary exhibition; submissions extended to February 1, 2027; no entry fee; works are not for sale through the museum (sj-mqt.org/50th-call-for-art). 'Soft Structures: The Female Body as Labor and Resistance' is on view to January 10, 2027. The old address sjquiltmuseum.org no longer belongs to the museum. Site lists exhibitions, events and workshops, a 50th-anniversary programme, SoFA pocket-park murals and 'Fiber Arts for Beginners' resources. Note its web address is now sj-mqt.org.",
     "website": "https://sj-mqt.org",
     "tags": [
       "sf-bay",
@@ -1457,7 +1457,7 @@
     ],
     "discipline": "museum",
     "source": "https://sj-mqt.org",
-    "lastVerified": "2026-10-28",
+    "lastVerified": "2026-12-07",
     "image": {
       "src": "/images/opportunities/baymk-sj-museum-quilts-textiles.webp",
       "alt": "A gallery of quilts at the San Jose Museum of Quilts and Textiles",
@@ -1938,7 +1938,7 @@
     "id": "baymk-crucible",
     "name": "The Crucible",
     "type": "workshop",
-    "status": "active",
+    "status": "unconfirmed",
     "location": {
       "city": "Oakland",
       "region": "California",
@@ -1959,7 +1959,7 @@
       "studio access"
     ],
     "description": "Oakland's big industrial-arts school, teaching glass, metal, clay, wood and more since 1999, with studio access, scholarships and free public tours.",
-    "details": "Events include a Hot Art Halloween iron pour and GIFTY, its holiday craft fair (Dec 5-6, 2026). Adult classes, studio access, private instruction and youth programmes.",
+    "details": "The Crucible announced a temporary closure in autumn 2026; its site says all events, including Gifty, are cancelled and that it cannot yet say when or whether it will reopen (thecrucible.org, checked Dec 7, 2026). Events include a Hot Art Halloween iron pour and GIFTY, its holiday craft fair (Dec 5-6, 2026). Adult classes, studio access, private instruction and youth programmes.",
     "website": "https://www.thecrucible.org",
     "tags": [
       "sf-bay",
@@ -1978,7 +1978,7 @@
     ],
     "discipline": "multi",
     "source": "https://www.thecrucible.org",
-    "lastVerified": "2026-10-28",
+    "lastVerified": "2026-12-07",
     "image": {
       "src": "/images/opportunities/baymk-crucible.webp",
       "alt": "A student working with a torch at a Crucible bench",
@@ -1994,7 +1994,7 @@
     "id": "baymk-crucible-gifty",
     "name": "GIFTY: The Crucible's Holiday Craft Fair",
     "type": "community",
-    "status": "active",
+    "status": "unconfirmed",
     "location": {
       "city": "Oakland",
       "region": "California",
@@ -2012,7 +2012,7 @@
       "60+ makers"
     ],
     "description": "Two floors of handmade goods from 60+ Oakland and Bay Area artists at The Crucible, with live demos and kids' activities.",
-    "details": "December 5-6, 2026: Sat 10am-6pm, Sun 11am-4pm.",
+    "details": "Cancelled. The Crucible announced a temporary closure in autumn 2026; its site says all events, including Gifty, are cancelled and that it cannot yet say when or whether it will reopen (thecrucible.org, checked Dec 7, 2026). December 5-6, 2026: Sat 10am-6pm, Sun 11am-4pm.",
     "website": "https://www.thecrucible.org/gifty/",
     "tags": [
       "sf-bay",
@@ -2028,7 +2028,7 @@
     ],
     "discipline": "market",
     "source": "https://www.thecrucible.org/gifty/",
-    "lastVerified": "2026-10-28",
+    "lastVerified": "2026-12-07",
     "image": {
       "src": "/images/opportunities/baymk-crucible-gifty.webp",
       "alt": "An instructor working a glowing gather of glass in the hot shop at The Crucible",
@@ -2629,7 +2629,7 @@
       "book art fair"
     ],
     "description": "Berkeley foundation for the handmade book, with a reference library of artists' books, a letterpress studio, lectures and workshops and a biennial international book art fair.",
-    "details": "Unit D. Library includes the Koch Collection and a consignment collection of artists' books; Emerging Artist Fellowship and research scholarship.",
+    "details": "The next CODEX Book Art Fair and Symposium is in early February 2028 (no fair in 2027); new exhibitor applications open in summer 2027. Unit D. Library includes the Koch Collection and a consignment collection of artists' books; Emerging Artist Fellowship and research scholarship.",
     "website": "https://www.codexfoundation.org",
     "tags": [
       "sf-bay",
@@ -2648,7 +2648,7 @@
     ],
     "discipline": "print",
     "source": "https://www.codexfoundation.org/visit-us/",
-    "lastVerified": "2026-10-28",
+    "lastVerified": "2026-12-07",
     "image": {
       "src": "/images/opportunities/baymk-codex-foundation.webp",
       "alt": "Hand-bound artists' books standing open on a table, from the Codex Foundation website",

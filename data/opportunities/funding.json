@@ -949,5 +949,150 @@
       "width": 1400,
       "height": 915
     }
+  },
+  {
+    "id": "fund-watershed-summer-residency",
+    "name": "Watershed Center for the Ceramic Arts: 2027 Summer Residency scholarships",
+    "type": "residency",
+    "status": "active",
+    "location": {
+      "city": "Edgecomb",
+      "region": "Maine",
+      "country": "USA",
+      "coordinates": {
+        "lat": 44.03423,
+        "lng": -69.53586
+      },
+      "approximate": true
+    },
+    "focusAreas": [
+      "ceramics",
+      "residency",
+      "scholarship",
+      "wood-firing"
+    ],
+    "description": "Two-week summer sessions at a ceramics-only residency in rural Maine. Full scholarships cover all residency fees and room and board; partial scholarships cover up to 75% of a session.",
+    "details": "2027 Summer Residency applications: November 15, 2026 to February 1, 2027, through SlideRoom; US$25 application fee. Scholarships are requested inside the same application ('Anyone can apply for a scholarship'); awards and session placements are finalised in mid-March. Merit-based Kiln God Awards fully fund five artists a year, and four partial scholarships in 2027 are open to anyone. Separate from the Salad Days residency on the same site, which is limited to American citizens. Coordinates are for the nearby town; the campus is at 103 Cochran Road, Edgecomb.",
+    "website": "https://www.watershedceramics.org/residencies/apply",
+    "tags": [
+      "residency",
+      "usa",
+      "ceramics",
+      "deadline-2027-02"
+    ],
+    "category": "residency",
+    "categories": [
+      "residency"
+    ],
+    "discipline": "ceramics",
+    "funding": {
+      "amount": "Full scholarship: residency fees plus room and board; partial: up to 75% of a session",
+      "pays": "fees"
+    },
+    "deadline": "1 February 2027 (applications opened 15 November 2026)",
+    "eligibility": "Open to any artist comfortable working independently in a ceramics studio; the page sets no nationality limit for summer sessions. Rwandan citizens: eligible.",
+    "visa": {
+      "fit": "check-with-attorney",
+      "note": "A scholarship that waives fees for a residency, not a wage. Confirm with Watershed and an immigration attorney that attending fits the current visa."
+    },
+    "source": "https://www.watershedceramics.org/residencies/scholarships",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "id": "fund-yingge-ceramics-museum-2028-exhibition-call",
+    "name": "Yingge Ceramics Museum: open call for 2028 exhibitions",
+    "type": "grant",
+    "status": "active",
+    "location": {
+      "city": "New Taipei City",
+      "region": "New Taipei",
+      "country": "Taiwan",
+      "coordinates": {
+        "lat": 24.94923,
+        "lng": 121.3521
+      }
+    },
+    "focusAreas": [
+      "ceramics",
+      "exhibition",
+      "museum",
+      "open-call"
+    ],
+    "description": "Taiwan's ceramics museum invites proposals for solo or group exhibitions in its galleries in 2028. No fee to apply, and it can be done entirely by email from anywhere.",
+    "details": "Submission period: 00:00 on December 1, 2026 until 17:00 on February 1, 2027 (Taiwan time, UTC+8), by email only, using the application form from the museum site. Open to any individual, group or curator engaged in ceramic art in Taiwan or abroad who has not had a solo show at the museum in the last two years; graduation or class shows are excluded. This is an exhibition-proposal call, separate from the Taiwan Ceramics Biennale competition. Read the full terms on the call page for what the museum provides and what the exhibitor covers (shipping in particular).",
+    "website": "https://en.ceramics.ntpc.gov.tw",
+    "tags": [
+      "exhibition",
+      "taiwan",
+      "ceramics",
+      "museum",
+      "deadline-2027-02"
+    ],
+    "category": "grant",
+    "categories": [
+      "grant"
+    ],
+    "discipline": "ceramics",
+    "funding": {
+      "amount": "An exhibition slot at the museum in 2028; no cash award",
+      "pays": "grant to project"
+    },
+    "deadline": "1 February 2027, 17:00 Taiwan time (opened 1 December 2026)",
+    "eligibility": "Any individual, group or curator engaged in ceramic art and ceramics production in Taiwan or abroad. Rwandan citizens: eligible.",
+    "visa": {
+      "fit": "fine-from-abroad",
+      "note": "An exhibition in Taiwan arranged by email; no US employment involved."
+    },
+    "source": "https://en.ceramics.ntpc.gov.tw/xmeventsnews/cont?xsmsid=0G344653078860504980&sid=0Q279638273607741071",
+    "lastVerified": "2026-12-07"
+  },
+  {
+    "id": "fund-martinsons-award-2027",
+    "name": "Martinsons Award 2027 (6th Latvia Ceramics Biennale)",
+    "type": "grant",
+    "status": "active",
+    "location": {
+      "city": "Daugavpils",
+      "region": "Latgale",
+      "country": "Latvia",
+      "coordinates": {
+        "lat": 55.88384,
+        "lng": 26.49745
+      }
+    },
+    "focusAreas": [
+      "ceramics",
+      "competition",
+      "biennale",
+      "sculpture"
+    ],
+    "description": "International ceramics competition and exhibition at the Rothko Museum, the central event of the Latvia Ceramics Biennale. Free to enter, open worldwide, with a prize fund of at least EUR 20,000.",
+    "details": "Applications are open until 30 April 2027; no application fee. Theme: 'Everything That Remains After Us'. Up to two artworks per applicant (individual or group), at least 80% ceramic, made in 2025-2027 and not shown in other competitions, with at least one dimension of 25 cm or more. A jury selects 60-80 artists; exhibition 10 September 2027 - 6 February 2028; winners announced at the opening. Who pays shipping is in the regulations linked from the page, not on the page itself.",
+    "website": "https://rothkomuseum.com/en/symposiums/martinsons-award-2027/",
+    "tags": [
+      "prize",
+      "competition",
+      "latvia",
+      "ceramics",
+      "deadline-2027-04"
+    ],
+    "category": "prize",
+    "categories": [
+      "prize",
+      "grant"
+    ],
+    "discipline": "ceramics",
+    "funding": {
+      "amount": "Prize fund of no less than EUR 20,000",
+      "pays": "prize"
+    },
+    "deadline": "30 April 2027",
+    "eligibility": "Ceramic artists and artist groups from around the world. Rwandan citizens: eligible.",
+    "visa": {
+      "fit": "fine-from-abroad",
+      "note": "A juried prize in Latvia entered online; no US employment involved."
+    },
+    "source": "https://rothkomuseum.com/en/symposiums/martinsons-award-2027/",
+    "lastVerified": "2026-12-07"
   }
 ]

@@ -1,40 +1,16 @@
 {
-  "about": "Hand-picked finds, rotated a few at a time on the home page and listed in full at /highlights. Dated ones disappear after `until`. `tag` is the small label; `line` says why it's worth the time. Curated 2026-10-28.",
+  "about": "Hand-picked finds, rotated a few at a time on the home page and listed in full at /highlights. Dated ones disappear after `until`. `tag` is the small label; `line` says why it's worth the time. Curated 2026-10-28; weekly look-around 2026-12-07.",
   "items": [
-    {
-      "id": "baycer-root-division",
-      "tag": "Deadline Nov 1",
-      "until": "2026-11-01",
-      "line": "Root Division's Studio Artist programme: a subsidised studio in exchange for teaching. Applications close November 1."
-    },
-    {
-      "id": "baymk-tac-textile-bazaar",
-      "tag": "Sat Nov 7",
-      "until": "2026-11-07",
-      "line": "The Textile Arts Council's bazaar at St Mary's: world and vintage textiles, and a room full of Bay Area weavers to meet."
-    },
-    {
-      "id": "baycer-merritt-ceramics",
-      "tag": "MerrittFest Nov 7",
-      "until": "2026-11-07",
-      "line": "Oakland studio with classes, a residency and outside firing. MerrittFest on November 7 is an easy way in."
-    },
     {
       "id": "baymk-lacis-museum",
       "tag": "Free tours",
-      "line": "A whole museum of lace and textiles in Berkeley, free to visit, with small classes attached (beaded cabochons on November 14)."
+      "line": "A whole museum of lace and textiles in Berkeley, free to visit, with small classes attached."
     },
     {
       "id": "baymk-sf-center-for-the-book",
       "tag": "New classes Nov 14",
       "until": "2026-12-20",
       "line": "Letterpress and bookbinding in the Mission. The spring workshop schedule goes up November 14; the Betsy Davids show runs to December 20."
-    },
-    {
-      "id": "baymk-crucible-gifty",
-      "tag": "Dec 5-6",
-      "until": "2026-12-06",
-      "line": "The Crucible's holiday craft fair in Oakland: glass, metal, wood and clay, made by the people who teach there."
     },
     {
       "id": "baymk-root-division-artist-fair",
@@ -55,10 +31,10 @@
       "line": "Free to enter, judged from photos, open to everyone. The Grand Prix is five million yen."
     },
     {
-      "id": "baycer-ceramic-art-center-of-marin-cacm",
+      "id": "baycer-cacm-artist-in-residence-2027",
       "tag": "Residency due Jan 30",
       "until": "2027-01-30",
-      "line": "A cone 10 studio for experienced potters in San Anselmo. Their 2027 residency is free; applications close January 30."
+      "line": "A free two-month residency at the Ceramic Art Center of Marin in San Anselmo, with studio access, firings and a gallery show. Applications close January 30."
     },
     {
       "id": "baycer-de-young-museum-rose-b-simpson-lexicon",
@@ -100,7 +76,7 @@
     {
       "id": "sfbay-hickory-clay",
       "tag": "Glaze class",
-      "line": "A six-week Glaze Design and Mixing course in the Mission, plus their own handmade glazes to buy while building up a shelf."
+      "line": "A six-week Glaze Design and Mixing course in the Mission, plus their own handmade glazes to buy while building up a shelf. Membership has no waitlist at the moment."
     },
     {
       "id": "baycer-san-francisco-state-university-school-of-art-ceramics",
@@ -131,6 +107,90 @@
       "id": "fund-unesco-ifcd",
       "tag": "For Rwanda",
       "line": "Up to US$100,000 for cultural projects, applied for through a Rwandan NGO or cooperative: the route for scaling up a project in Rwanda. Usually opens in March."
+    },
+    {
+      "id": "sfst-sfclayworks",
+      "tag": "Sat Dec 12",
+      "until": "2026-12-12",
+      "line": "A holiday market inside the Bayview co-op, noon to 5: work by 14 or more of its artists, and a look at one of the few places in the city that rents private studio space."
+    },
+    {
+      "id": "sfbay-themes-projects-conversations-in-clay",
+      "tag": "Until Dec 19",
+      "until": "2026-12-19",
+      "line": "An all-ceramics show at Minnesota Street Project: stoneware and porcelain vessels and amphorae by Len Carella and Malinda Reich. Last days."
+    },
+    {
+      "id": "sfbay-ruby-s-clay-studio-gallery",
+      "tag": "Until Dec 23",
+      "until": "2026-12-23",
+      "line": "Ruby's holiday sale in the Castro, open daily 10 to 7: the quickest way to see what the co-op's members make. Winter classes start January 5."
+    },
+    {
+      "id": "sfbay-berkeley-potters-guild",
+      "tag": "Until Dec 24",
+      "until": "2026-12-24",
+      "line": "Thirteen Berkeley potters open their studios for the guild's holiday show: December 12-13 and 19 through 24, 11 to 5."
+    },
+    {
+      "id": "baymk-textile-arts-council",
+      "tag": "Sat Jan 16",
+      "until": "2027-01-16",
+      "line": "The Textile Arts Council's Sinton Lecture at the de Young, on the weavings of Miguel Arzabe. 10am in the Koret Auditorium, and on Zoom."
+    },
+    {
+      "id": "sfbay-museum-of-craft-and-design",
+      "tag": "Until Jan 17",
+      "until": "2027-01-17",
+      "line": "Last weeks of OBJECTS: USA at the Museum of Craft and Design, a new take on the 1969 studio-craft survey. Fight and Flight 2, on keeping a craft practice going in the Bay Area, opens February 6."
+    },
+    {
+      "id": "sfbay-fog-design-art-2027",
+      "tag": "Jan 21-24",
+      "until": "2027-01-24",
+      "line": "FOG Design+Art fills Fort Mason for four days in SF Art Week: the galleries that show craft and design at the top of the market, all in one walk."
+    },
+    {
+      "id": "baycer-ceramic-art-center-of-marin-cacm",
+      "tag": "Talk Jan 23",
+      "until": "2027-01-23",
+      "line": "Claudia Tarantino, five decades in porcelain, talks at the Ceramic Art Center of Marin in San Anselmo: 4 to 6pm, $25, open to non-members."
+    },
+    {
+      "id": "baymk-sj-museum-quilts-textiles",
+      "tag": "Due Feb 1",
+      "until": "2027-02-01",
+      "line": "An open call for Bay Area textile artists: the San Jose Museum of Quilts & Textiles' juried 50th-anniversary show. No entry fee; weaving fits."
+    },
+    {
+      "id": "fund-watershed-summer-residency",
+      "tag": "Due Feb 1",
+      "until": "2027-02-01",
+      "line": "Two weeks at Watershed in Maine, a residency built entirely around clay. Full scholarships cover fees, room and board, and are requested on the same form."
+    },
+    {
+      "id": "fund-yingge-ceramics-museum-2028-exhibition-call",
+      "tag": "Due Feb 1",
+      "until": "2027-02-01",
+      "line": "Taiwan's ceramics museum is taking proposals for 2028 exhibitions from artists anywhere. Free to apply, by email."
+    },
+    {
+      "id": "sfbay-laney-college-ceramics-wood-firing-workshop",
+      "tag": "Starts Feb 4",
+      "until": "2027-02-04",
+      "line": "Twelve Thursdays of wood firing at Laney College in Oakland: make the work, then load, fire and unload the kiln as a team. $765 public rate."
+    },
+    {
+      "id": "sfst-clayroom-potrero",
+      "tag": "Feb 8-9",
+      "until": "2027-02-09",
+      "line": "A two-day china painting workshop with Bradley Klem at Clayroom Potrero: overglaze pigments, a cone 018 firing, resists and decals. From $375."
+    },
+    {
+      "id": "fund-martinsons-award-2027",
+      "tag": "Due Apr 30",
+      "until": "2027-04-30",
+      "line": "The Latvia Ceramics Biennale's competition at the Rothko Museum: free to enter, open worldwide, prize fund of at least EUR 20,000."
     }
   ]
 }
