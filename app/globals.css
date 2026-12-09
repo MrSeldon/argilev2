@@ -272,3 +272,305 @@
   position: absolute;
   inset: -0.75rem -0.5rem;
 }
+
+/* Earth domes gallery (/domes) ----------------------------------------------
+   Photo-led plates. Colours come from page-level variables so this one page
+   can follow the reader's light or dark setting; the rest of the site is
+   light only. */
+.domes {
+  --d-ground: var(--paper);
+  --d-frame: var(--oat);
+  --d-ink: var(--ink);
+  --d-ink-2: var(--ink-2);
+  --d-ink-3: var(--ink-3);
+  --d-line: var(--line);
+  --d-accent: #96492a;
+  color: var(--d-ink);
+}
+.domes h1,
+.domes h2,
+.domes h3 {
+  color: var(--d-ink);
+}
+.domes .d-2 {
+  color: var(--d-ink-2);
+}
+.domes .d-3 {
+  color: var(--d-ink-3);
+}
+.domes .d-rule {
+  border-color: var(--d-line);
+}
+.domes .d-link {
+  color: var(--d-ink);
+  text-decoration: underline;
+  text-decoration-color: var(--d-line);
+  text-underline-offset: 4px;
+  transition: text-decoration-color 400ms;
+}
+.domes .d-link:hover {
+  text-decoration-color: var(--d-accent);
+}
+
+.plate + .plate {
+  margin-top: 4.5rem;
+}
+@media (min-width: 768px) {
+  .plate + .plate {
+    margin-top: 7.5rem;
+  }
+}
+.plate-link {
+  display: block;
+  color: inherit;
+}
+.plate-text {
+  margin-top: 1.1rem;
+  display: grid;
+  gap: 0.35rem 2.5rem;
+}
+@media (min-width: 768px) {
+  .plate-text {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    align-items: baseline;
+    margin-top: 1.4rem;
+  }
+  .plate-name,
+  .plate-place {
+    grid-column: 1;
+  }
+  .plate-line {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+  .plate-more {
+    grid-column: 2;
+  }
+}
+.plate-name {
+  font-family: var(--font-cormorant), "Cormorant Garamond", serif;
+  font-weight: 300;
+  font-size: 2rem;
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+  transition: color 400ms;
+}
+@media (min-width: 768px) {
+  .plate-name {
+    font-size: 2.6rem;
+  }
+}
+.plate-link:hover .plate-name {
+  color: var(--d-accent);
+}
+.plate-place {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--d-ink-3);
+}
+.plate-by::before {
+  content: "· ";
+}
+.plate-line {
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  color: var(--d-ink-2);
+  max-width: 58ch;
+  text-wrap: pretty;
+}
+.plate-more {
+  font-size: 0.875rem;
+  color: var(--d-ink);
+  text-decoration: underline;
+  text-decoration-color: var(--d-line);
+  text-underline-offset: 4px;
+  transition: text-decoration-color 400ms;
+  min-height: 2.75rem;
+  display: flex;
+  align-items: center;
+  width: fit-content;
+}
+.plate-link:hover .plate-more {
+  text-decoration-color: var(--d-accent);
+}
+.plate-credits {
+  margin-top: 0.25rem;
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--d-ink-3);
+}
+.plate-credits a {
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
+  text-underline-offset: 2px;
+  padding: 0.5rem 0.15rem;   /* a little more to tap */
+  margin: -0.5rem -0.15rem;
+}
+.plate-credits a:hover {
+  text-decoration-color: currentColor;
+}
+
+/* Mosaics: the shape follows the number of photographs. */
+.mosaic {
+  display: grid;
+  gap: 6px;
+}
+@media (min-width: 768px) {
+  .mosaic {
+    gap: 10px;
+  }
+}
+.frame {
+  position: relative;
+  overflow: hidden;
+  background: var(--d-frame);
+  min-height: 0;
+}
+.frame img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1200ms cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+.plate-link:hover .frame img {
+  transform: scale(1.02);
+}
+.mosaic-1 .frame {
+  aspect-ratio: 4 / 3;
+}
+.mosaic-2,
+.mosaic-3,
+.mosaic-4,
+.mosaic-5 {
+  grid-template-columns: 1fr 1fr;
+}
+.mosaic-2 .frame,
+.mosaic-3 .frame,
+.mosaic-4 .frame,
+.mosaic-5 .frame {
+  aspect-ratio: 1 / 1;
+}
+.mosaic-4 {
+  grid-template-columns: repeat(3, 1fr);
+}
+.mosaic-3 .frame:first-child,
+.mosaic-4 .frame:first-child,
+.mosaic-5 .frame:first-child {
+  grid-column: 1 / -1;
+  aspect-ratio: 4 / 3;
+}
+@media (min-width: 768px) {
+  .mosaic-1 .frame {
+    aspect-ratio: 16 / 9;
+  }
+  .mosaic-2 {
+    grid-template-columns: 7fr 5fr;
+    aspect-ratio: 2 / 1;
+  }
+  .mosaic-3 {
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    aspect-ratio: 2 / 1;
+  }
+  .mosaic-3 .frame:first-child {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+  }
+  .mosaic-4 {
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: 2fr 1.25fr;
+    aspect-ratio: 3 / 2;
+  }
+  .mosaic-4 .frame:first-child {
+    grid-column: 1 / -1;
+  }
+  .mosaic-4 .frame:not(:first-child) {
+    grid-column: span 2;
+  }
+  .mosaic-5 {
+    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    aspect-ratio: 2 / 1;
+  }
+  .mosaic-5 .frame:first-child {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+  }
+  .mosaic-2 .frame,
+  .mosaic-3 .frame,
+  .mosaic-4 .frame,
+  .mosaic-5 .frame,
+  .mosaic-3 .frame:first-child,
+  .mosaic-4 .frame:first-child,
+  .mosaic-5 .frame:first-child {
+    aspect-ratio: auto;
+  }
+  /* Every other plate mirrors, so the page does not march down one side. */
+  .plate:nth-of-type(even) .mosaic-2 {
+    grid-template-columns: 5fr 7fr;
+  }
+  .plate:nth-of-type(even) .mosaic-3 {
+    grid-template-columns: 1fr 2fr;
+  }
+  .plate:nth-of-type(even) .mosaic-3 .frame:first-child {
+    grid-column: 2;
+  }
+  .plate:nth-of-type(even) .mosaic-5 {
+    grid-template-columns: 1fr 1fr 2fr;
+  }
+  .plate:nth-of-type(even) .mosaic-5 .frame:first-child {
+    grid-column: 3;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .domes {
+    --d-ground: #191816;
+    --d-frame: #2a2824;
+    --d-ink: #f1ebe0;
+    --d-ink-2: #cbbfab;
+    --d-ink-3: #9c9384;
+    --d-line: #3b3832;
+    --d-accent: #d99a78;
+  }
+  html:has(.domes),
+  html:has(.domes) body {
+    background: #191816;
+  }
+  html:has(.domes) body > header {
+    background: rgba(25, 24, 22, 0.9);
+    border-color: #3b3832;
+  }
+  html:has(.domes) body > header a {
+    color: #cbbfab;
+  }
+  html:has(.domes) body > header a:hover,
+  html:has(.domes) body > header a[aria-current="page"] {
+    color: #f1ebe0;
+  }
+  html:has(.domes) body > footer {
+    border-color: #3b3832;
+  }
+  html:has(.domes) body > footer p,
+  html:has(.domes) body > footer a {
+    color: #9c9384;
+  }
+  html:has(.domes) body > footer a:hover {
+    color: #f1ebe0;
+  }
+}
+@media (prefers-color-scheme: dark) {
+  html:has(.domes) body > nav {
+    background: rgba(25, 24, 22, 0.95);
+    border-color: #3b3832;
+  }
+  html:has(.domes) body > nav a {
+    color: #9c9384;
+  }
+  html:has(.domes) body > nav a[aria-current="page"] {
+    color: #f1ebe0;
+  }
+}

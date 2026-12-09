@@ -19,6 +19,15 @@ export const metadata = {
 // Re-render daily so the inspiration picks change.
 export const revalidate = 3600;   // the day's highlights and inspiration turn over
 
+// The picture on the Earth domes card (see /domes for the gallery and its credits).
+const DOMES_PHOTO = {
+  src: "/images/domes/majara-1.webp",
+  alt: "Blue, red and yellow earth domes packed close together by the sea, Majara Residence, Hormuz Island",
+  credit: "Payman Barkhordari",
+  creditUrl: "https://commons.wikimedia.org/wiki/File:Majara_Residence.jpg",
+  license: "CC BY-SA 4.0",
+};
+
 interface Doorway {
   n: string;
   title: string;
@@ -139,6 +148,34 @@ export default async function Home() {
             </span>
           ))}
         </p>
+      </section>
+
+      {/* Earth domes: a photograph and two sentences, into the gallery ----- */}
+      <section className="wrap mt-24 md:mt-36" aria-labelledby="domes">
+        <Link href="/domes" className="group block md:grid md:grid-cols-12 md:gap-10 md:items-end">
+          <div className="md:col-span-7 relative overflow-hidden bg-oat aspect-[3/2]">
+            <Image
+              src={DOMES_PHOTO.src}
+              alt={DOMES_PHOTO.alt}
+              fill
+              sizes="(min-width: 768px) 58vw, 92vw"
+              className="object-cover photo-zoom"
+            />
+          </div>
+          <div className="md:col-span-5 pt-5 md:pt-0 md:pb-1">
+            <h2 id="domes" className="font-serif font-light text-[2.1rem] md:text-display-md leading-[1.05] transition-colors duration-400 group-hover:text-terracotta-deep">
+              Earth domes
+            </h2>
+            <p className="text-body-lg text-ink-2 mt-3 text-pretty">
+              Photographs of what has been built with earth domes and vaults. The CalEarth campus in the
+              California desert first, then lodges, schools and villages around the world.
+            </p>
+            <span className="link-quiet mt-2 group-hover:text-terracotta-deep">
+              See the photographs <span aria-hidden="true">→</span>
+            </span>
+          </div>
+        </Link>
+        <Credit photo={DOMES_PHOTO} className="mt-2" />
       </section>
 
       {/* Highlights: a few hand-picked finds, a different set each day ------ */}
